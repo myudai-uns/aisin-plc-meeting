@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>アイシン高丘東北 PLC案件｜協力会社打ち合わせ アジェンダ＆議事メモ</title>
+<style>
+  :root{
+    --bg:#1f2421; --panel:#2b322e; --panel2:#343c37; --line:#475049;
+    --ink:#f2f4f1; --sub:#aab4ac; --orange:#ff8c42; --green:#6fbf73;
+    --chip:#3a433c;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Hiragino Kaku Gothic ProN","Yu Gothic",Meiryo,sans-serif;
+    line-height:1.7;font-size:15px}
+  .wrap{max-width:960px;margin:0 auto;padding:28px 20px 80px}
+  header.top{border-left:6px solid var(--orange);padding:6px 0 6px 16px;margin-bottom:8px}
+  header.top h1{margin:0;font-size:23px;font-weight:800;letter-spacing:.02em}
+  header.top .meta{color:var(--sub);font-size:13px;margin-top:6px}
+  .flowbox{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    padding:16px 18px;margin:18px 0;font-size:14px}
+  .flowbox b{color:var(--orange)}
+  .flow{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:6px}
+  .node{background:var(--chip);border:1px solid var(--line);border-radius:8px;padding:8px 12px;font-weight:700}
+  .node.pm{border-color:var(--orange);color:var(--orange)}
+  .node.you{border-color:var(--green);color:var(--green)}
+  .arrow{color:var(--sub)}
+  h2{font-size:18px;font-weight:800;margin:34px 0 12px;padding-bottom:8px;
+    border-bottom:2px solid var(--line);display:flex;align-items:center;gap:10px}
+  h2 .num{background:var(--orange);color:#1f2421;border-radius:6px;
+    width:26px;height:26px;display:inline-flex;align-items:center;justify-content:center;
+    font-size:15px;font-weight:900;flex:none}
+  h3{font-size:15px;color:var(--green);margin:18px 0 6px;font-weight:800}
+  .card{background:var(--panel);border:1px solid var(--line);border-radius:10px;
+    padding:14px 18px;margin:12px 0}
+  ul{margin:6px 0 6px;padding-left:20px}
+  li{margin:4px 0}
+  .understand{background:var(--panel2);border-left:4px solid var(--green);
+    border-radius:6px;padding:8px 12px;margin:8px 0;font-size:14px}
+  .understand b{color:var(--green)}
+  table{width:100%;border-collapse:collapse;margin:10px 0;font-size:14px}
+  th,td{border:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+  th{background:var(--panel2);color:var(--orange);font-weight:700}
+  .summary td:first-child{white-space:nowrap;color:var(--sub)}
+  .key3{background:linear-gradient(180deg,#3a2a1c,#2b322e);
+    border:1px solid var(--orange);border-radius:10px;padding:14px 20px;margin:14px 0}
+  .key3 h2{border:0;margin:0 0 8px;color:var(--orange)}
+  .key3 ol{margin:0;padding-left:22px}
+  .key3 li{margin:6px 0;font-weight:700}
+  /* fillable memo */
+  .memo{background:var(--panel);border:1px dashed var(--orange);border-radius:10px;padding:14px 18px;margin:10px 0}
+  .fill{display:block;min-height:46px;background:#222824;border:1px solid var(--line);
+    border-radius:6px;padding:8px 10px;margin:6px 0 14px;color:var(--ink)}
+  .fill:focus{outline:2px solid var(--orange)}
+  label.f{font-size:13px;color:var(--sub);font-weight:700}
+  .agree{display:inline-block;background:var(--chip);border:1px solid var(--green);
+    color:var(--green);border-radius:20px;padding:2px 10px;font-size:12px;font-weight:700;margin-left:8px}
+  .tip{color:var(--sub);font-size:13px}
+  .pill{display:inline-block;background:var(--chip);border:1px solid var(--line);
+    border-radius:6px;padding:2px 8px;font-size:12px;margin:2px 4px 2px 0}
+  footer{margin-top:40px;color:var(--sub);font-size:12px;border-top:1px solid var(--line);padding-top:14px}
+  @media print{body{background:#fff;color:#000}.fill{border-color:#999}}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <h1>アイシン高丘東北｜PLC稼働データ可視化 案件</h1>
+    <div class="meta">協力会社（現地調査・データ収集構築）打ち合わせ ｜ アジェンダ＆議事メモ ｜ 2026-06-25</div>
+  </header>
+
+  <div class="flowbox">
+    <b>本日の構図</b> — 技術を詰める場ではなく、<b>作業を任せる相手へのディレクション</b>の場。
+    <div class="flow">
+      <span class="node">クライアント（自動車部品工場）</span>
+      <span class="arrow">↑↓</span>
+      <span class="node you">あなた＝元請け／PM（窓口・取りまとめ）</span>
+      <span class="arrow">↑↓</span>
+      <span class="node pm">協力会社（現地調査・実装側）＝本日の相手</span>
+    </div>
+  </div>
+
+  <!-- ===== 案件サマリー ===== -->
+  <h2><span class="num">0</span>案件サマリー（前提共有）</h2>
+  <div class="card">
+    <p><b>目的：</b>クライアント工場の富士電機製PLCから稼働データ等を社内DBへ集約し、ソフトウェアで可視化する。</p>
+    <table class="summary">
+      <tr><td>CPUモジュール</td><td>富士電機 <b>NP1PS-32R</b>（MICREX-SX SPH300シリーズ）</td></tr>
+      <tr><td>電源モジュール</td><td>富士電機 NP1S-22</td></tr>
+      <tr><td>通信モジュール</td><td>NP1L-ET1 または NP1L-ET2 <span class="pill">現地未確認</span></td></tr>
+      <tr><td>規模</td><td>PLC 10台未満</td></tr>
+      <tr><td>プログラミングツール</td><td>SX-Programmer Standard / Expert（D300win）</td></tr>
+    </table>
+    <p class="tip">技術メモ：NP1L-ET1/ET2はFL-net（制御用ネットワーク／共通メモリのサイクリック通信）系統。PCが直接読めない構成の可能性が高く、<b>FL-net I/F または OPCゲートウェイの要否が費用の最大分岐点</b>。PLCは基本「読まれる側」＝改修リスクの低い<b>プル（ポーリング）が現実解</b>になりやすい。</p>
+  </div>
+
+  <!-- ===== PMが握る5軸 ===== -->
+  <h2><span class="num">★</span>PMとして握るべき5つの軸</h2>
+  <table>
+    <tr><th>軸</th><th>目的</th><th>曖昧だと起きる事故</th></tr>
+    <tr><td>① スコープ分界</td><td>協力会社／クライアント／自社の線引き</td><td>「やってもらえると思っていた」</td></tr>
+    <tr><td>② 成果物の定義</td><td>現地調査で何を納品物として持ち帰るか文書化</td><td>再訪・再調査、設計に着手できない</td></tr>
+    <tr><td>③ 体制・客先接触ルール</td><td>客先接触・連絡経路をPM経由に一本化</td><td>直接接触トラブル・情報錯綜</td></tr>
+    <tr><td>④ スケジュール</td><td>調査→報告→構成案→見積の節目を置く</td><td>遅延、客先へ報告できない</td></tr>
+    <tr><td>⑤ 費用・責任</td><td>調査費・構築見積・瑕疵責任の所在</td><td>後出し費用、責任の押し付け合い</td></tr>
+  </table>
+
+  <!-- ===== アジェンダ本体 ===== -->
+  <h2><span class="num">1</span>背景・座組みの共有</h2>
+  <div class="understand"><b>理解：</b>あなたは技術当事者でなく、<b>客先窓口・品質と納期の責任者</b>。本日は“安心して任せられる相手か”を見極める。</div>
+  <div class="card">
+    <h3>ディレクション／質問</h3>
+    <ul>
+      <li>富士電機SPH300・FL-netの<b>実績はあるか</b>（類似案件・件数）？</li>
+      <li>「PLC→DB可視化」を<b>ワンストップで請けられるか／一部のみか</b>？</li>
+    </ul>
+  </div>
+
+  <h2><span class="num">2</span>技術前提のすり合わせ</h2>
+  <div class="understand"><b>理解：</b>FL-netはPCが直接読めない可能性が高い＝I/FやOPCの要否で費用が大きく動く。相手にプロとして見解を出させる。</div>
+  <div class="card">
+    <h3>質問</h3>
+    <ul>
+      <li>NP1L-ET1/ET2から<b>どの方式で取るのが定石か</b>（FL-net I/F／OPC／PLC改修）？</li>
+      <li><b>プッシュ／プルの推奨</b>と、その理由・リスクは？</li>
+    </ul>
+  </div>
+
+  <h2><span class="num">3</span>現地調査スコープと成果物の確定 <span class="agree">最重要</span></h2>
+  <div class="understand"><b>理解：</b>PMの肝。「半日〜1日で何を持ち帰り、どんな報告書で納品するか」を文書で確定できれば本日は成功。</div>
+  <div class="card">
+    <h3>ディレクション／質問</h3>
+    <ul>
+      <li>現地調査の<b>納品物は何か</b>（調査報告書／ネットワーク図／タグ一覧／構成案／概算見積）？フォーマットは？</li>
+      <li>調査で確認する<b>項目リスト</b>を漏れなく合意できるか？
+        <div>
+          <span class="pill">通信モジュール型番(ET1/ET2)</span>
+          <span class="pill">PLCのIP/FL-netノード番号/サブネット</span>
+          <span class="pill">FL-net設定</span>
+          <span class="pill">D300winシステム定義・タグ</span>
+          <span class="pill">共通メモリ割付資料の有無</span>
+          <span class="pill">ネットワーク図・盤内写真</span>
+          <span class="pill">敷設環境(空きポート/電源)</span>
+          <span class="pill">PLCは同一NWか島分かれか</span>
+        </div>
+      </li>
+      <li>調査だけで<b>設計に足りない場合の再訪条件・追加費用</b>は？</li>
+      <li>必要な<b>事前情報・機材</b>（D300winライセンス／FL-net I/F／客先資料）は誰が用意するか？</li>
+    </ul>
+  </div>
+
+  <h2><span class="num">4</span>客先接触ルール・体制 <span class="agree">PM必須</span></h2>
+  <div class="understand"><b>理解：</b>協力会社が客先に直接やり取りすると情報も商流も乱れる。<b>接触は原則あなた経由</b>が定石。</div>
+  <div class="card">
+    <h3>ディレクション／質問</h3>
+    <ul>
+      <li>客先連絡・現地立会いは<b>あなた（PM）同行が前提</b>でよいか？</li>
+      <li>客先への質問・依頼は<b>あなたを経由</b>するルールに合意できるか？</li>
+      <li>先方の<b>担当者・技術者は誰がアサイン</b>されるか（窓口一本化）？</li>
+    </ul>
+  </div>
+
+  <h2><span class="num">5</span>スケジュール・費用・責任</h2>
+  <div class="understand"><b>理解：</b>客先へ報告できる節目と、お金・責任の所在を曖昧にしない。</div>
+  <div class="card">
+    <h3>ディレクション／質問</h3>
+    <ul>
+      <li>現地調査の<b>実施可能日・所要時間・費用</b>は？</li>
+      <li>調査後の<b>構成案・見積の提出リードタイム</b>は？</li>
+      <li>構築後の<b>保守・瑕疵対応の範囲</b>は？</li>
+      <li>商流（<b>あなた経由の下請けか／別契約か</b>）の希望は？</li>
+    </ul>
+  </div>
+
+  <!-- ===== 最低限3点 ===== -->
+  <div class="key3">
+    <h2>本日「最低限ここだけは持ち帰る」3点</h2>
+    <ol>
+      <li>現地調査の成果物定義＋確認項目リスト（文書で合意）</li>
+      <li>客先接触ルールと体制（PM経由で一本化）</li>
+      <li>調査の日程・費用・次の提出物リードタイム</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h3>PMの立ち回りメモ</h3>
+    <ul>
+      <li>技術の細部で対等に語ろうとしない。<b>スコープ・納期・責任・客先調整を管理する人</b>として振る舞う。</li>
+      <li>決まったことは<b>その場で口頭合意→後日メールで議事確定</b>（言った言わない防止）。</li>
+      <li>相手の見解は<b>「客先にそのまま説明できる言葉か」</b>で評価する。</li>
+    </ul>
+  </div>
+
+  <!-- ===== 議事メモ（その場で記入） ===== -->
+  <h2><span class="num">✎</span>議事メモ（その場で記入）</h2>
+  <div class="memo" contenteditable="false">
+    <label class="f">出席者／日時</label>
+    <div class="fill" contenteditable="true"></div>
+
+    <label class="f">① スコープ分界 ― 決まったこと</label>
+    <div class="fill" contenteditable="true"></div>
+
+    <label class="f">② 成果物の定義（納品物・フォーマット・確認項目）</label>
+    <div class="fill" contenteditable="true"></div>
+
+    <label class="f">③ 客先接触ルール・体制（窓口・PM同行可否）</label>
+    <div class="fill" contenteditable="true"></div>
+
+    <label class="f">④ スケジュール（調査日・報告・構成案/見積リードタイム）</label>
+    <div class="fill" contenteditable="true"></div>
+
+    <label class="f">⑤ 費用・責任・商流</label>
+    <div class="fill" contenteditable="true"></div>
+
+    <label class="f">技術方式の方向性（FL-net I/F／OPC／プッシュ・プル）</label>
+    <div class="fill" contenteditable="true"></div>
+
+    <label class="f">宿題・ToDo（誰が・いつまでに・何を）</label>
+    <div class="fill" contenteditable="true"></div>
+  </div>
+  <p class="tip">※ 各枠はクリックでそのまま入力できます。印刷／PDF保存（Ctrl+P）で議事録として配布可。</p>
+
+  <footer>
+    アイシン高丘東北 PLC案件 ｜ 協力会社打ち合わせ用 アジェンダ＆議事メモ ｜ 作成 2026-06-25
+  </footer>
+
+</div>
+</body>
+</html>
